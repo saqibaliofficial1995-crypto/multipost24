@@ -44,6 +44,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T00:17:47.682852+00:00"
+    },
+    "1dsFi8z5wfNRXnoKLydiL3QMp0Ro5W8Df": {
+      "name": "5 Animals That Had The WORST Day Of Their Lives #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "A5Gr0Pwa54E",
+      "yt_url": "https://youtu.be/A5Gr0Pwa54E",
+      "title": "Top 3 animals that climb trees like pros #Shorts",
+      "topic": "Wildlife climbing",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#animals"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T13:42:41.428433+00:00"
     }
   },
   "history": [
@@ -70,6 +85,14 @@
       "topic": "Rare Wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T00:17:47.682852+00:00"
+    },
+    {
+      "drive_id": "1dsFi8z5wfNRXnoKLydiL3QMp0Ro5W8Df",
+      "yt_id": "A5Gr0Pwa54E",
+      "title": "Top 3 animals that climb trees like pros #Shorts",
+      "topic": "Wildlife climbing",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T13:42:41.428433+00:00"
     }
   ]
 }
