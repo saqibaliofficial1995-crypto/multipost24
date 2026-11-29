@@ -1,0 +1,45 @@
+{
+  "channel_id": "UCrSFYoMf35uwbV6uReAouSA",
+  "channel_title": "Cuddle Pet ",
+  "start_date": "2026-11-22",
+  "end_date": "2026-11-29",
+  "metrics": {
+    "kind": "youtubeAnalytics#resultTable",
+    "columnHeaders": [
+      {
+        "name": "views",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "estimatedMinutesWatched",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "averageViewDuration",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersGained",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      },
+      {
+        "name": "subscribersLost",
+        "columnType": "METRIC",
+        "dataType": "INTEGER"
+      }
+    ],
+    "rows": [
+      [
+        1202,
+        390,
+        35,
+        4,
+        2
+      ]
+    ]
+  }
+}
