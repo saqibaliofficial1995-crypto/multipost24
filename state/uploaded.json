@@ -164,6 +164,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T12:58:40.806882+00:00"
+    },
+    "1uhrfoH5nUxxZDVKWf-SqnWcxvPq2yTUP": {
+      "name": "5 Animals That Build Incredible Homes #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "chvbu_564xM",
+      "yt_url": "https://youtu.be/chvbu_564xM",
+      "title": "Wait for number 1! You won't believe this. #Shorts",
+      "topic": "Animal Architecture",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#nature",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T09:04:02.178763+00:00"
     }
   },
   "history": [
@@ -254,6 +269,14 @@
       "topic": "Ancient wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T12:58:40.806882+00:00"
+    },
+    {
+      "drive_id": "1uhrfoH5nUxxZDVKWf-SqnWcxvPq2yTUP",
+      "yt_id": "chvbu_564xM",
+      "title": "Wait for number 1! You won't believe this. #Shorts",
+      "topic": "Animal Architecture",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T09:04:02.178763+00:00"
     }
   ]
 }
