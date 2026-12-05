@@ -209,6 +209,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T13:51:54.221280+00:00"
+    },
+    "1tBYsJtJgbUPQVHRKvhDwRZabWcYVJUUN": {
+      "name": "5 Animals That Barely Ever Sleep #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "qxukUc_OQv4",
+      "yt_url": "https://youtu.be/qxukUc_OQv4",
+      "title": "Wait for number 1! You won't believe this. #Shorts",
+      "topic": "Wildlife Countdown",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animals",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T22:52:48.677723+00:00"
     }
   },
   "history": [
@@ -323,6 +338,14 @@
       "topic": "Endangered wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T13:51:54.221280+00:00"
+    },
+    {
+      "drive_id": "1tBYsJtJgbUPQVHRKvhDwRZabWcYVJUUN",
+      "yt_id": "qxukUc_OQv4",
+      "title": "Wait for number 1! You won't believe this. #Shorts",
+      "topic": "Wildlife Countdown",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T22:52:48.677723+00:00"
     }
   ]
 }
