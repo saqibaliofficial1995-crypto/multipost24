@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T05:29:23.915890+00:00"
+    },
+    "1VDLlXYEdWlZGTNihhE6O4i3ZPh1bY8as": {
+      "name": "5 Animals That Are Surprisingly Smart #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "L8jzhdEc6F8",
+      "yt_url": "https://youtu.be/L8jzhdEc6F8",
+      "title": "Wait for number 1! The smartest animal... #Shorts",
+      "topic": "Wildlife countdown",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animals",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T22:07:53.021866+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Animal survival",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T05:29:23.915890+00:00"
+    },
+    {
+      "drive_id": "1VDLlXYEdWlZGTNihhE6O4i3ZPh1bY8as",
+      "yt_id": "L8jzhdEc6F8",
+      "title": "Wait for number 1! The smartest animal... #Shorts",
+      "topic": "Wildlife countdown",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T22:07:53.021866+00:00"
     }
   ]
 }
