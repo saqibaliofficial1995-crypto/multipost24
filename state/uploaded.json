@@ -314,6 +314,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T18:33:14.012477+00:00"
+    },
+    "1s31BN7DIgjQD1FggtldhlbZSwkhCQ4yn": {
+      "name": "5 Animals That Live Alone In The Wild #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "zWpjRFB71b0",
+      "yt_url": "https://youtu.be/zWpjRFB71b0",
+      "title": "Wait for number 1! You won't believe this #Shorts",
+      "topic": "Wildlife Countdown",
+      "tags_count": 12,
+      "hashtags": [
+        "#wildlife",
+        "#nature",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T20:21:17.787048+00:00"
     }
   },
   "history": [
@@ -484,6 +499,14 @@
       "topic": "Desert Wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T18:33:14.012477+00:00"
+    },
+    {
+      "drive_id": "1s31BN7DIgjQD1FggtldhlbZSwkhCQ4yn",
+      "yt_id": "zWpjRFB71b0",
+      "title": "Wait for number 1! You won't believe this #Shorts",
+      "topic": "Wildlife Countdown",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T20:21:17.787048+00:00"
     }
   ]
 }
