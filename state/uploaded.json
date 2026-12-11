@@ -329,6 +329,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-10T20:21:17.787048+00:00"
+    },
+    "1x2vbB9wSkJHXUqyAx6SL04PZ_7z3KnjT": {
+      "name": "5 Animals That Are Masters Of Escape #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "oShDUalqOLM",
+      "yt_url": "https://youtu.be/oShDUalqOLM",
+      "title": "Wait for the #1 animal reveal! #Shorts",
+      "topic": "Wildlife Countdown",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#nature"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-11T21:33:15.069350+00:00"
     }
   },
   "history": [
@@ -507,6 +522,14 @@
       "topic": "Wildlife Countdown",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-10T20:21:17.787048+00:00"
+    },
+    {
+      "drive_id": "1x2vbB9wSkJHXUqyAx6SL04PZ_7z3KnjT",
+      "yt_id": "oShDUalqOLM",
+      "title": "Wait for the #1 animal reveal! #Shorts",
+      "topic": "Wildlife Countdown",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-11T21:33:15.069350+00:00"
     }
   ]
 }
