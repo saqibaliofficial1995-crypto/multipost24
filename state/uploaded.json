@@ -344,6 +344,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-11T21:33:15.069350+00:00"
+    },
+    "172H5yAOluVtF6ELtewpg08Sf2qU7jlvG": {
+      "name": "5 Animals That Can Survive Without Food For Months #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "k-YvNoTo8OA",
+      "yt_url": "https://youtu.be/k-YvNoTo8OA",
+      "title": "Wait for the #1 animal! #Shorts",
+      "topic": "Wildlife Countdown",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#animals"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-12T20:15:29.559066+00:00"
     }
   },
   "history": [
@@ -530,6 +545,14 @@
       "topic": "Wildlife Countdown",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-11T21:33:15.069350+00:00"
+    },
+    {
+      "drive_id": "172H5yAOluVtF6ELtewpg08Sf2qU7jlvG",
+      "yt_id": "k-YvNoTo8OA",
+      "title": "Wait for the #1 animal! #Shorts",
+      "topic": "Wildlife Countdown",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-12T20:15:29.559066+00:00"
     }
   ]
 }
