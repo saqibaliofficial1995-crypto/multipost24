@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-13T19:36:39.515506+00:00"
+    },
+    "1Z0CGcm5ZY9sxgvThDOmgr6MI5m1JLus2": {
+      "name": "5 Animals That Are Born To Swim #shorts #viralshorts #animals #wildlife.mp4",
+      "yt_id": "_0v-l4orOkg",
+      "yt_url": "https://youtu.be/_0v-l4orOkg",
+      "title": "Wait for number 1! Baby animals #Shorts",
+      "topic": "baby animals",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#babyanimals",
+        "#wildlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-14T21:45:58.254657+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "Water birds and insects",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-13T19:36:39.515506+00:00"
+    },
+    {
+      "drive_id": "1Z0CGcm5ZY9sxgvThDOmgr6MI5m1JLus2",
+      "yt_id": "_0v-l4orOkg",
+      "title": "Wait for number 1! Baby animals #Shorts",
+      "topic": "baby animals",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-14T21:45:58.254657+00:00"
     }
   ]
 }
